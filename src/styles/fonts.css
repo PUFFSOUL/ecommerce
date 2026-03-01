@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Righteous&family=Bebas+Neue&family=Archivo+Black&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Righteous', cursive;
+  font-weight: 400;
+}
+
+.funky-text {
+  font-family: 'Bebas Neue', cursive;
+}
+
+.bold-text {
+  font-family: 'Archivo Black', cursive;
+}

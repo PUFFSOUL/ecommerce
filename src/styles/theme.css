@@ -1,0 +1,134 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  
+  /* Puff Soul Custom Colors - Updated Palette */
+  --primary-green: #1E3A34;       /* Deep Muted Green */
+  --secondary-sage: #7C9A87;      /* Smoky Sage */
+  --accent-sand: #C8A97E;         /* Warm Sand */
+  --bg-stone: #F2EFEA;            /* Soft Stone */
+  --text-charcoal: #2B2B2B;       /* Charcoal Slate */
+  
+  /* Theme colors based on Puff Soul palette */
+  --background: #F2EFEA;
+  --foreground: #2B2B2B;
+  --card: #ffffff;
+  --card-foreground: #2B2B2B;
+  --popover: #ffffff;
+  --popover-foreground: #2B2B2B;
+  --primary: #1E3A34;
+  --primary-foreground: #F2EFEA;
+  --secondary: #7C9A87;
+  --secondary-foreground: #2B2B2B;
+  --muted: #7C9A87;
+  --muted-foreground: #2B2B2B;
+  --accent: #C8A97E;
+  --accent-foreground: #2B2B2B;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(30, 58, 52, 0.2);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #1E3A34;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #C8A97E;
+  --chart-1: #1E3A34;
+  --chart-2: #7C9A87;
+  --chart-3: #C8A97E;
+  --chart-4: #5a9073;
+  --chart-5: #a88b68;
+  --radius: 0.625rem;
+  --sidebar: #1E3A34;
+  --sidebar-foreground: #F2EFEA;
+  --sidebar-primary: #C8A97E;
+  --sidebar-primary-foreground: #2B2B2B;
+  --sidebar-accent: #7C9A87;
+  --sidebar-accent-foreground: #2B2B2B;
+  --sidebar-border: #7C9A87;
+  --sidebar-ring: #C8A97E;
+}
+
+/* Custom animations */
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease-out forwards;
+}
+
+/* Google Maps Autocomplete Styling */
+.pac-container {
+  background-color: #0F2E23 !important;
+  border: 1px solid rgba(124, 154, 135, 0.3) !important;
+  border-radius: 0.5rem !important;
+  margin-top: 4px !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3) !important;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.pac-item {
+  border-top: 1px solid rgba(124, 154, 135, 0.2) !important;
+  padding: 12px 16px !important;
+  color: #F4F4F4 !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+.pac-item:hover {
+  background-color: rgba(124, 154, 135, 0.2) !important;
+}
+
+.pac-item-selected {
+  background-color: rgba(200, 169, 126, 0.2) !important;
+}
+
+.pac-item-query {
+  color: #C8A97E !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+}
+
+.pac-matched {
+  color: #E3C77A !important;
+  font-weight: 600 !important;
+}
+
+.pac-icon {
+  background-image: none !important;
+  width: 20px !important;
+  height: 20px !important;
+  margin-right: 12px !important;
+}
+
+.pac-icon::before {
+  content: "📍";
+  font-size: 16px;
+  display: block;
+}
+
+.pac-logo::after {
+  display: none !important;
+}
